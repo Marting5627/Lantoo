@@ -2,9 +2,9 @@
 
 蓝图是一款用于整理素材、拉片、解析镜头和制作参考板的桌面应用。
 
-## 0.1.0 公测 2
+## 0.1.0 公测 3
 
-[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.2/Lantoo-0.1.0-beta.2-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.2/Lantoo-Setup-0.1.0-beta.2-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.1.0-beta.1/Lantoo-AI-0.1.0.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
+[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-0.1.0-beta.3-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-Setup-0.1.0-beta.3-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.1.0-beta.1/Lantoo-AI-0.1.0.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
 
 Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode 签名和真机安装验收。
 
@@ -20,6 +20,10 @@ Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode
 | Windows x64 | `.exe` | 打开安装向导，按提示选择目录 |
 | Codex、Antigravity | `Lantoo-AI-*.zip` | 在「设置 → 插件与连接」点对应客户端右侧的「一键部署」。也可解压后按包内说明安装 |
 | Chrome | `Lantoo-Chrome-*.zip` | 解压后保留文件夹，在 `chrome://extensions` 开启开发者模式，点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录 |
+
+## 从 Eagle 导入图片和视频
+
+打开 Eagle 并选择资料库。在 Lantoo 的「设置 → 实验功能」开启 Eagle，再从「素材 → Eagle」浏览文件夹、搜索或双击预览。点「导入 Lantoo」保存副本，点「解析」可直接保存副本并进入图片解析或视频拉片。Eagle 原件会保留。切换 Eagle 资料库后请点「刷新」。
 
 ## 连接 AI 客户端
 
