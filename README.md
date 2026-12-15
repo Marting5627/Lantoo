@@ -2,9 +2,9 @@
 
 蓝图是一款用于整理素材、拉片、解析镜头和制作参考板的桌面应用。
 
-## 0.1.0 公测 1
+## 0.1.0 公测 2
 
-[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.1/Lantoo-0.1.0-beta.1-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.1/Lantoo-Setup-0.1.0-beta.1-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.1.0-beta.1/Lantoo-AI-0.1.0.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
+[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.2/Lantoo-0.1.0-beta.2-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.2/Lantoo-Setup-0.1.0-beta.2-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.1.0-beta.1/Lantoo-AI-0.1.0.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
 
 Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode 签名和真机安装验收。
 
@@ -18,10 +18,18 @@ Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode
 | --- | --- | --- |
 | macOS 15 及以上，Apple 芯片 | `.dmg` | 打开后将 Lantoo 拖入「应用程序」 |
 | Windows x64 | `.exe` | 打开安装向导，按提示选择目录 |
-| Codex、Antigravity | `Lantoo-AI-*.zip` | 推荐在 Lantoo「设置 → 插件与连接」点「安装」。也可以解压后按包内说明安装 |
+| Codex、Antigravity | `Lantoo-AI-*.zip` | 在「设置 → 插件与连接」点对应客户端右侧的「一键部署」。也可解压后按包内说明安装 |
 | Chrome | `Lantoo-Chrome-*.zip` | 解压后保留文件夹，在 `chrome://extensions` 开启开发者模式，点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录 |
 
-先启动 Lantoo，再连接插件。AI 插件需要 Node.js 22.12 或更高版本，以及对应的命令行工具 `codex` 或 `agy`。重开客户端会话，发送「请调用 lanto_get_guide，报告连接状态和插件版本」即可核对连接。
+## 连接 AI 客户端
+
+在「设置 → 插件与连接」选择要用的客户端。每次只部署所选项。Lantoo 会复用可用的 Node.js，缺少时下载到自己的工具目录。
+
+- **Codex**　展开 OpenAI，确认已安装 Codex 并启用 `codex` 命令行工具，再点 Codex 右侧的「一键部署」。
+- **Antigravity**　点「一键部署」。缺少 `agy` 时，Lantoo 会一并安装。
+- **ChatGPT**　展开 OpenAI，点 ChatGPT 右侧的「一键部署」或「启动连接」。按提示在本机输入隧道信息，在 ChatGPT 中完成授权。
+
+连接后，打开客户端新会话，发送「请调用 lanto_get_guide，报告连接状态和插件版本」。
 
 Chrome 商店版通过审核并发布后可[通过链接安装](https://chromewebstore.google.com/detail/dnabgdkeilelahjdnfaofhficgijlpbb)。同一浏览器个人资料选择一种安装方式。使用早期私测版的用户，请先停用旧扩展。
 
