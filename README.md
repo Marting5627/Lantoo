@@ -4,7 +4,7 @@
 
 ## 0.1.0 公测 3
 
-[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-0.1.0-beta.3-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-Setup-0.1.0-beta.3-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.1.0-beta.1/Lantoo-AI-0.1.0.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
+[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-0.1.0-beta.3-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.3/Lantoo-Setup-0.1.0-beta.3-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.2.2-beta.1/Lantoo-AI-0.2.2.zip)　·　[Chrome 扩展](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.0-beta.1/Lantoo-Chrome-0.1.0.zip)
 
 Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode 签名和真机安装验收。
 
@@ -26,6 +26,8 @@ Mac 安装包已通过 Apple 公证。Windows 安装包尚未进行 Authenticode
 打开 Eagle 并选择资料库。在 Lantoo 的「设置 → 实验功能」开启 Eagle，再从「素材 → Eagle」浏览文件夹、搜索或双击预览。点「导入 Lantoo」保存副本，点「解析」可直接保存副本并进入图片解析或视频拉片。Eagle 原件会保留。切换 Eagle 资料库后请点「刷新」。
 
 ## 连接 AI 客户端
+
+AI 插件 0.2.2 同时包含 Codex 和 Antigravity。整片聊天需要配套的桌面版，单独更新插件不会新增桌面入口。
 
 在「设置 → 插件与连接」选择要用的客户端。每次只部署所选项。Lantoo 会复用可用的 Node.js，缺少时下载到自己的工具目录。
 
