@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lanto": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server.mjs",
+        "Antigravity"
+      ]
+    }
+  }
+}

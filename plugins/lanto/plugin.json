@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lanto",
+  "version": "0.2.2",
+  "description": "在 Lantoo 中预览和整理素材、拉片、解析整片或单镜、反推画面提示词，导出分镜板并按需打包原图。",
+  "author": {
+    "name": "Lantoo"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lantoo 蓝图",
+        "shortDescription": "镜头解析、画面反推和分镜板导出",
+        "longDescription": "在 Lantoo 中预览和整理素材、拉片、解析整片或单镜、反推画面提示词，导出分镜板并按需打包原图。",
+        "developerName": "Lantoo",
+        "category": "Creativity",
+        "defaultPrompt": [
+          "读取 Lantoo 使用手册并报告连接状态。",
+          "解析我选中的图片或首个镜头，分段反推代表画面的提示词，先给我看草稿。",
+          "请先读手册，再对我选中的视频拉片，按景别整理逆光镜头，导出 PDF 分镜板并打包素材。"
+        ],
+        "capabilities": [
+          "Interactive"
+        ],
+        "composerIcon": "./assets/lanto.png",
+        "logo": "./assets/lanto.png"
+      }
+    }
+  }
+}
