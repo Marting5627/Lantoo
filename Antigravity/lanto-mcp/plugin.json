@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "lanto-mcp",
   "displayName": "Lantoo 蓝图",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "在 Lantoo 中预览和整理素材、拉片、解析整片或单镜、反推画面提示词，导出分镜板并按需打包原图。",
   "suggestedPrompts": [
     "解析我选中的图片或首个镜头，分段反推代表画面的提示词，先给我看草稿。",
