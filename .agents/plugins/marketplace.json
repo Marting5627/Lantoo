@@ -1,14 +1,14 @@
 {
-  "name": "lanto-local",
+  "name": "lantoo-local",
   "interface": {
     "displayName": "Lantoo 蓝图"
   },
   "plugins": [
     {
-      "name": "lanto",
+      "name": "lantoo",
       "source": {
         "source": "local",
-        "path": "./plugins/lanto"
+        "path": "./plugins/lantoo"
       },
       "policy": {
         "installation": "AVAILABLE",
