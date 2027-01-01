@@ -2,9 +2,9 @@
 
 蓝图是一款用于整理素材、拉片、解析镜头和制作分镜板的桌面应用。
 
-## 0.1.0 公测 24
+## 0.1.0 公测 26
 
-[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.24/Lantoo-0.1.0-beta.24-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.24/Lantoo-Setup-0.1.0-beta.24-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.2.7-beta.1/Lantoo-AI-0.2.7.zip)　·　[Chrome 离线包](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.14-beta.1/Lantoo-Chrome-0.1.14.zip)
+[macOS · Apple 芯片](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.26/Lantoo-0.1.0-beta.26-arm64.dmg)　·　[Windows · x64](https://github.com/Marting5627/Lantoo/releases/download/desktop-v0.1.0-beta.26/Lantoo-Setup-0.1.0-beta.26-x64.exe)　·　[AI 插件](https://github.com/Marting5627/Lantoo/releases/download/ai-v0.2.18-beta.1/Lantoo-AI-0.2.18.zip)　·　[Chrome 离线包](https://github.com/Marting5627/Lantoo/releases/download/chrome-v0.1.14-beta.1/Lantoo-Chrome-0.1.14.zip)
 
 Mac 应用和安装镜像已通过 Apple 公证。Windows x64 版已在 Windows 云端环境完成安装及交互测试，尚未签署 Authenticode，系统可能提示未知发布者。
 
@@ -37,7 +37,7 @@ Mac 应用和安装镜像已通过 Apple 公证。Windows x64 版已在 Windows 
 
 ## 连接 AI 客户端
 
-AI 插件 0.2.7 支持 Codex 和 Antigravity。升级建议先安装公测 24，再从「设置 → 插件与连接」点击对应客户端的「检查并更新」。新 MCP 服务名为 `lantoo`。更新后请在新会话中查看工具。
+AI 插件 0.2.18 支持 Codex 和 Antigravity。升级建议先安装公测 26，再从「设置 → 插件与连接」点击对应客户端的「检查并更新」。更新后请在新会话里连接 `lantoo`。
 
 在「设置 → 插件与连接」选择要用的客户端。每次只部署所选项。Lantoo 会复用可用的 Node.js，缺少时下载到自己的工具目录。
 
@@ -45,13 +45,15 @@ AI 插件 0.2.7 支持 Codex 和 Antigravity。升级建议先安装公测 24，
 - **Antigravity**　点「一键部署」。缺少 `agy` 时，Lantoo 会一并安装。
 - **ChatGPT**　展开 OpenAI，点 ChatGPT 右侧的「一键部署」或「启动连接」。按提示在本机输入隧道信息，在 ChatGPT 中完成授权。
 
-在客户端新会话中发送「请调用 lantoo_get_guide，报告连接状态和插件版本」。选中 Lantoo 内的视频并在聊天中连接后，可以指定单个、多个镜头或整片解析。点击绿色标记所在镜头的「查看解析」核对详情。收藏时会跳过未解析的镜头。
+在新聊天中发送「连接 Lantoo，打开素材」。在「素材」里跨页勾选，点「引用素材」将简名加入草稿，确认后再发送。遇到重名可逐项选择。访问本地目录或 Eagle 需单独授权。
+
+可以指定单镜、多镜或整片解析。若从桌面发起，请回到已接通的聊天发送「继续解析」。在「解析」页点选镜头，双击打开预览。绿色标记表示已有解析，点「查看解析」核对详情。点星标或「收藏」写入解析库，未解析的镜头会跳过。
 
 Chrome 商店版与离线版只需保留一种。使用早期私测版的用户请先停用旧扩展。
 
 ## 软件更新
 
-首次使用 0.1.0 时，请从本页手动安装。之后，桌面端每 24 小时最多在启动时自动检查一次，也可以在「设置 → 关于」点击「检查更新」。在公测 24 中，Mac 选择「自动更新」前请先保存工作。下载并校验通过后会安装和重启。Windows 选择「安装更新」后，下载并校验安装包，再打开安装向导。公测版可更新至正式版，正式版只接收后续正式版。
+首次使用 0.1.0 时，请从本页手动安装。之后，桌面端每 24 小时最多在启动时自动检查一次，也可以在「设置 → 关于」点击「检查更新」。在公测 26 中，Mac 选择「自动更新」前请先保存工作。下载并校验通过后会安装和重启。Windows 选择「安装更新」后，下载并校验安装包，再打开安装向导。公测版可更新至正式版，正式版只接收后续正式版。
 
 ## 版本与许可
 
